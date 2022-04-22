@@ -3,4 +3,4 @@ Welcome to the Thread-Watcher wiki! Below you will find some links to helpful re
 - [support server](https://discord.gg/793fagUfmr)
 - [website](https://familyfriendly.xyz/thread)
 - [official instance](https://discord.com/oauth2/authorize?client_id=870715447136366662&scope=bot%20applications.commands&permissions=122406571008)
-- [self host manual](https://example.com) __coming soon!__
+- [self host manual](https://example.com)
