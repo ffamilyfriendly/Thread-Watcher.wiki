@@ -37,5 +37,3 @@ Do not let anyone you don't 100% trust use eval as it will allow them to run cod
 will reload all the commands
 
 can only be used by users in the `owners` array
-
-(this will be worked on at a later date. Too tired rn)
